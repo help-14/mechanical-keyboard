@@ -399,6 +399,7 @@ Others:
 - [QMK Proton C symbol/footprint for KiCad](https://github.com/qmk/qmk_hardware/tree/master/kicad/proton_c),  [Eagle](https://github.com/qmk/qmk_hardware/tree/master/eagle)
 - [ESP32 KiCad Footprints](https://github.com/adamjvr/ESP32-kiCAD-Footprints)
 - [Kicad kbplacer](https://github.com/adamws/kicad-kbplacer?tab=readme-ov-file) - KiCad plugin for automatic keyboard's key placement and routing
+- [Klakk](https://tryklakk.com/en/keyboard-sounds/) - Preview 14 software keyboard sounds in a browser. The paid Mac and Windows apps add the sounds while you type, with a three-day trial from first launch.
 
 ## Tutorials
 
