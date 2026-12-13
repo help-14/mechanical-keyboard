@@ -401,6 +401,7 @@ Others:
 - [ESP32 KiCad Footprints](https://github.com/adamjvr/ESP32-kiCAD-Footprints)
 - [Kicad kbplacer](https://github.com/adamws/kicad-kbplacer?tab=readme-ov-file) - KiCad plugin for automatic keyboard's key placement and routing
 - [Klakk](https://tryklakk.com/en/keyboard-sounds/) - Preview 14 software keyboard sounds in a browser. The paid Mac and Windows apps add the sounds while you type, with a three-day trial from first launch.
+- [Test Devices Hub](https://testdeviceshub.com/) - Free browser keyboard tester for dead keys and switch chatter, plus mouse, monitor and gamepad tests, no signup.
 
 ## Tutorials
 
