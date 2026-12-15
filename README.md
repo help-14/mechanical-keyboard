@@ -385,6 +385,7 @@ Others:
 - [Keyboard Layouter Plugin](https://github.com/yskoht/keyboard-layouter) - Keyboard Layouter is a plugin for KiCad(pcbnew). This plugin places switch footprints in the location specified by JSON of Keyboard Layout Editor.
 - [mrkeebs Pcb Generator](http://kbpcb.mrkeebs.com/) - Quickly create PCB from KLE json.
 - [Kalerator](https://kalerator.clueboard.co/) - PCB generator for keyboard-layout-editor generated layouts.
+- [PCB Trace Width & Current Calculator](https://tovior.com/resources/trace-width-and-current-calculator/) - Estimate trace width and voltage drop for an RGB keyboard power rail from the current, copper weight, trace length and allowed temperature rise.
 - [Keyboard Firmware Builder](https://kbfirmware.com/) - Online QMK Firmware Builder. (2+ years behind QMK firmware master).
 - [QMK Configurator](https://config.qmk.fm/)  - An open source configurator for QMK Firmware.
 - [TypingPractice.ai Keyboard Tester](https://typingpractice.ai/keyboard-test) - Browser keyboard tester for ANSI, ISO, JIS and ABNT2 layouts (full size, compact, Mac) that flags switch chatter and counts how many keys register at once.
