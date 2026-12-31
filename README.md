@@ -386,6 +386,7 @@ Others:
 - [mrkeebs Pcb Generator](http://kbpcb.mrkeebs.com/) - Quickly create PCB from KLE json.
 - [Kalerator](https://kalerator.clueboard.co/) - PCB generator for keyboard-layout-editor generated layouts.
 - [PCB Trace Width & Current Calculator](https://tovior.com/resources/trace-width-and-current-calculator/) - Estimate trace width and voltage drop for an RGB keyboard power rail from the current, copper weight, trace length and allowed temperature rise.
+- [Embeddronics Battery Life Calculator](https://embeddronics.com/tools/battery-life-calculator) - Estimate wireless keyboard runtime from battery capacity, typing current, sleep current and time spent in each state.
 - [Keyboard Firmware Builder](https://kbfirmware.com/) - Online QMK Firmware Builder. (2+ years behind QMK firmware master).
 - [QMK Configurator](https://config.qmk.fm/)  - An open source configurator for QMK Firmware.
 - [TypingPractice.ai Keyboard Tester](https://typingpractice.ai/keyboard-test) - Browser keyboard tester for ANSI, ISO, JIS and ABNT2 layouts (full size, compact, Mac) that flags switch chatter and counts how many keys register at once.
